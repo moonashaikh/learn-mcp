@@ -1,0 +1,20 @@
+
+#
+
+### Call greet tool
+### Test get_time tool
+POST http://localhost:5173/mcp
+Content-Type: application/json
+Accept: application/json, text/event-stream
+
+{
+  "jsonrpc": "2.0",
+  "method": "tools/call",
+  "params": {
+    "name": "get_time",
+    "arguments": {
+      "timezone": "Asia/Karachi"
+    }
+  },
+  "id": 4
+}

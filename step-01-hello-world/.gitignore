@@ -1,0 +1,19 @@
+# Logs
+npm-debug.log*
+yarn.log*
+
+# Runtime stuff
+/.git/
+/out/
+/dist/
+
+# Local dev
+/.cloudflare/*
+!.cloudflare/worker-configuration.d.ts
+
+# TypeScript
+*.tsbuildinfo
+*.tslint
+
+# Environment
+.env*
