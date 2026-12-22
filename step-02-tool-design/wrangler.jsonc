@@ -1,0 +1,41 @@
+// {
+//   "$schema": "node_modules/wrangler/config-schema.json",
+//   "name": "learn-mcp-step-02",
+//   "main": "src/index.ts",
+//   "compatibility_date": "2026-12-21",
+//   "compatibility_flags": [],
+//   "kv_namespaces": [
+//     {
+//       "binding": "NOTES",
+//       "id": "ab3f59d970bb4aad80fff6558fe20df8"
+//     }
+//   ]
+// }
+
+// {
+//   "$schema": "node_modules/wrangler/config-schema.json",
+//   "name": "learn-mcp-step-02",
+//   "main": "src/index.ts",
+//   "compatibility_date": "2026-12-21",
+//   "compatibility_flags": ["nodejs_compat"],
+//   "kv_namespaces": [
+//     {
+//       "binding": "NOTES",
+//       "id": "ab3f59d970bb4aad80fff6558fe20df8"
+//     }
+//   ]
+// }
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "learn-mcp-step-02",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-20",
+  "compatibility_flags": ["nodejs_compat"],
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "ab3f59d970bb4aad80fff6558fe20df8"
+    }
+  ]
+}
